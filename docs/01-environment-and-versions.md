@@ -70,14 +70,9 @@ source ~/gz_ws/install/setup.bash
 export IGN_GAZEBO_SYSTEM_PLUGIN_PATH=$HOME/gz_ws/src/ardupilot_gazebo/build:$IGN_GAZEBO_SYSTEM_PLUGIN_PATH
 export IGN_GAZEBO_RESOURCE_PATH=$HOME/gz_ws/src/ardupilot_gazebo/models:$HOME/gz_ws/src/ardupilot_gazebo/worlds:$IGN_GAZEBO_RESOURCE_PATH
 alias start_gazebo_drone='LIBGL_ALWAYS_SOFTWARE=1 QT_QPA_PLATFORM=xcb ign gazebo -v4 -r ~/gz_ws/src/ardupilot_gazebo/worlds/iris_arducopter_obstacles.world'
-
-# These must NOT be active for Fortress (they point at the Harmonic build):
-# export GZ_SIM_SYSTEM_PLUGIN_PATH=$HOME/ardupilot_gazebo/build:$GZ_SIM_SYSTEM_PLUGIN_PATH
-# export GZ_SIM_RESOURCE_PATH=$HOME/ardupilot_gazebo/models:$HOME/ardupilot_gazebo/worlds:$GZ_SIM_RESOURCE_PATH
 ```
 
-Note: `export GZ_VERSION=harmonic` was also still active in the author's `.bashrc` (line 139) on 2026-12-21.
-It was not needed for the tests. If you build `ros_gz` from source for Fortress, make sure it is not set.
+Only the `IGN_GAZEBO_*` variables above are needed. Do not set any `GZ_SIM_*` or `GZ_VERSION` variables.
 
 ## Commands to check your own versions
 

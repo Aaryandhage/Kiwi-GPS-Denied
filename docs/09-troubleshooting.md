@@ -20,8 +20,8 @@ The symbol [IgnitionPluginHook] is missing ...
 [Err] Failed to load system plugin [libArduPilotPlugin.so]
 ```
 
-Fortress (`ign`) also reads `GZ_SIM_SYSTEM_PLUGIN_PATH`. That variable, set in `~/.bashrc`, pointed to an old
-**Harmonic** build in `~/ardupilot_gazebo`, so the wrong library was found first. The correct one is in
+Fortress (`ign`) also reads `GZ_SIM_SYSTEM_PLUGIN_PATH`. That variable, set in `~/.bashrc`, pointed to another
+plugin build in `~/ardupilot_gazebo`, so the wrong library was found first. The correct one is in
 `~/gz_ws/src/ardupilot_gazebo/build` (it contains `IgnitionPluginHook`).
 
 Fix:

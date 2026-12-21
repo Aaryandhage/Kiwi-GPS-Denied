@@ -46,4 +46,4 @@ Then start the simulation as in [doc 03](03-start-the-simulation.md).
 ## Notes
 
 - Old hand-made backups of `model.sdf` (13 files) were removed from the repo. Git history keeps them if you ever need one.
-- The model's ArduPilot plugin (`libArduPilotPlugin.so`) must be the **Fortress** build. See doc 09, the Harmonic plugin path problem.
+- The model's ArduPilot plugin (`libArduPilotPlugin.so`) must be the **Fortress** build (doc 02). If Gazebo loads another one, see doc 09.

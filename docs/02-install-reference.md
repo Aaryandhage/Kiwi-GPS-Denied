@@ -60,7 +60,7 @@ Check that the plugin exports what Fortress needs:
 nm -D ~/gz_ws/src/ardupilot_gazebo/build/libArduPilotPlugin.so | grep IgnitionPluginHook
 ```
 
-You must see a line with `IgnitionPluginHook`. If not, you built the wrong branch (use `fortress`, not the Harmonic one).
+You must see a line with `IgnitionPluginHook`. If not, you built the wrong branch (use the `fortress` branch).
 
 ## 6. Model and world
 
