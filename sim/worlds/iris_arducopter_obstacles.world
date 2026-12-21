@@ -1,0 +1,222 @@
+<?xml version="1.0" ?>
+<sdf version="1.7">
+  <world name="iris_arducopter_runway">
+    <plugin filename="libignition-gazebo-physics-system.so"
+      name="ignition::gazebo::systems::Physics">
+    </plugin>
+    <plugin filename="libignition-gazebo-user-commands-system.so"
+      name="ignition::gazebo::systems::UserCommands">
+    </plugin>
+    <plugin filename="libignition-gazebo-scene-broadcaster-system.so"
+      name="ignition::gazebo::systems::SceneBroadcaster">
+    </plugin>
+    <plugin filename="libignition-gazebo-sensors-system.so"
+      name="ignition::gazebo::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="libignition-gazebo-imu-system.so"
+      name="ignition::gazebo::systems::Imu">
+    </plugin>
+
+    <scene>
+      <ambient>1.0 1.0 1.0</ambient>
+      <background>0.8 0.8 0.8</background>
+      <sky></sky>
+    </scene>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.8 0.8 0.8 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <constant>0.9</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <include>
+      <uri>model://runway</uri>
+    </include>
+
+    <include>
+      <uri>model://iris_with_zed2i</uri>
+    </include>
+
+    <!-- Dense visual features for RGB-D / VO -->
+    <include>
+      <uri>model://feature_floor</uri>
+    </include>
+
+    <!-- Asymmetric 3D geometry for ICP -->
+    <include>
+      <uri>model://icp_landmarks</uri>
+    </include>
+
+
+    <model name="wall_obstacle_1">
+      <pose>30 0 2.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.3 6 5</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.3 6 5</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 1 0 1</ambient>
+            <diffuse>1 1 0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+
+    <!-- ZIGZAG OBSTACLE 1: irregular block, center path -->
+    <model name="zigzag_obstacle_1">
+      <static>true</static>
+      <pose>4.5 0.0 0 0 0 0</pose>
+      <link name="link">
+        <collision name="base_collision">
+          <pose>0 0 0.75 0 0 0</pose>
+          <geometry><box><size>1.0 0.8 1.5</size></box></geometry>
+        </collision>
+        <visual name="base_visual">
+          <pose>0 0 0.75 0 0 0</pose>
+          <geometry><box><size>1.0 0.8 1.5</size></box></geometry>
+          <material><ambient>0.8 0.2 0.1 1</ambient><diffuse>0.8 0.2 0.1 1</diffuse></material>
+        </visual>
+
+        <collision name="top_collision">
+          <pose>0.25 0.15 1.65 0 0 0.4</pose>
+          <geometry><box><size>0.7 0.5 0.5</size></box></geometry>
+        </collision>
+        <visual name="top_visual">
+          <pose>0.25 0.15 1.65 0 0 0.4</pose>
+          <geometry><box><size>0.7 0.5 0.5</size></box></geometry>
+          <material><ambient>1 0.3 0.1 1</ambient><diffuse>1 0.3 0.1 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ZIGZAG OBSTACLE 2: tall uneven pillar, right side -->
+    <model name="zigzag_obstacle_2">
+      <static>true</static>
+      <pose>6.5 -1.3 0 0 0 0</pose>
+      <link name="link">
+        <collision name="pillar_collision">
+          <pose>0 0 1.2 0 0 0</pose>
+          <geometry><cylinder><radius>0.45</radius><length>2.4</length></cylinder></geometry>
+        </collision>
+        <visual name="pillar_visual">
+          <pose>0 0 1.2 0 0 0</pose>
+          <geometry><cylinder><radius>0.45</radius><length>2.4</length></cylinder></geometry>
+          <material><ambient>0.4 0.4 0.4 1</ambient><diffuse>0.4 0.4 0.4 1</diffuse></material>
+        </visual>
+
+        <collision name="side_collision">
+          <pose>0.35 0.25 1.0 0 0 0.7</pose>
+          <geometry><box><size>0.7 0.3 1.2</size></box></geometry>
+        </collision>
+        <visual name="side_visual">
+          <pose>0.35 0.25 1.0 0 0 0.7</pose>
+          <geometry><box><size>0.7 0.3 1.2</size></box></geometry>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>0.5 0.5 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ZIGZAG OBSTACLE 3: tree-like obstacle, left side -->
+    <model name="zigzag_tree_obstacle_3">
+      <static>true</static>
+      <pose>8.5 1.3 0 0 0 0</pose>
+      <link name="link">
+        <collision name="trunk_collision">
+          <pose>0 0 1.0 0 0 0</pose>
+          <geometry><cylinder><radius>0.25</radius><length>2.0</length></cylinder></geometry>
+        </collision>
+        <visual name="trunk_visual">
+          <pose>0 0 1.0 0 0 0</pose>
+          <geometry><cylinder><radius>0.25</radius><length>2.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.18 0.05 1</ambient><diffuse>0.35 0.18 0.05 1</diffuse></material>
+        </visual>
+
+        <collision name="canopy_collision">
+          <pose>0 0 2.35 0 0 0</pose>
+          <geometry><sphere><radius>0.9</radius></sphere></geometry>
+        </collision>
+        <visual name="canopy_visual">
+          <pose>0 0 2.35 0 0 0</pose>
+          <geometry><sphere><radius>0.9</radius></sphere></geometry>
+          <material><ambient>0.05 0.45 0.08 1</ambient><diffuse>0.05 0.45 0.08 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ZIGZAG OBSTACLE 4: wide irregular wall piece, right side -->
+    <model name="zigzag_obstacle_4">
+      <static>true</static>
+      <pose>10.5 -1.0 0 0 0 0.5</pose>
+      <link name="link">
+        <collision name="main_collision">
+          <pose>0 0 1.0 0 0 0</pose>
+          <geometry><box><size>1.4 0.4 2.0</size></box></geometry>
+        </collision>
+        <visual name="main_visual">
+          <pose>0 0 1.0 0 0 0</pose>
+          <geometry><box><size>1.4 0.4 2.0</size></box></geometry>
+          <material><ambient>0.7 0.7 0.2 1</ambient><diffuse>0.7 0.7 0.2 1</diffuse></material>
+        </visual>
+
+        <collision name="offset_collision">
+          <pose>-0.35 0.35 0.75 0 0 -0.4</pose>
+          <geometry><box><size>0.6 0.8 1.5</size></box></geometry>
+        </collision>
+        <visual name="offset_visual">
+          <pose>-0.35 0.35 0.75 0 0 -0.4</pose>
+          <geometry><box><size>0.6 0.8 1.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.25 1</ambient><diffuse>0.9 0.9 0.25 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ZIGZAG OBSTACLE 5: mixed box and cylinder, center-left near final path -->
+    <model name="zigzag_obstacle_5">
+      <static>true</static>
+      <pose>12.0 0.8 0 0 0 0</pose>
+      <link name="link">
+        <collision name="box_collision">
+          <pose>0 0 0.8 0 0 0.2</pose>
+          <geometry><box><size>0.9 0.7 1.6</size></box></geometry>
+        </collision>
+        <visual name="box_visual">
+          <pose>0 0 0.8 0 0 0.2</pose>
+          <geometry><box><size>0.9 0.7 1.6</size></box></geometry>
+          <material><ambient>0.2 0.2 0.9 1</ambient><diffuse>0.2 0.2 0.9 1</diffuse></material>
+        </visual>
+
+        <collision name="cylinder_collision">
+          <pose>0.45 -0.25 1.8 0 0 0</pose>
+          <geometry><cylinder><radius>0.3</radius><length>1.0</length></cylinder></geometry>
+        </collision>
+        <visual name="cylinder_visual">
+          <pose>0.45 -0.25 1.8 0 0 0</pose>
+          <geometry><cylinder><radius>0.3</radius><length>1.0</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 1 1</ambient><diffuse>0.1 0.1 1 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>

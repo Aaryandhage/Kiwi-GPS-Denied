@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+
+<robot name="iris_with_zed2i"
+       xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Base -->
+  <link name="base_link"/>
+
+  <!-- Camera mount -->
+  <link name="zed_mount_link"/>
+
+  <joint name="zed_mount_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="zed_mount_link"/>
+    <origin xyz="0.22 0 0.12" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Camera body -->
+  <link name="zed_camera_link"/>
+
+  <joint name="zed_camera_joint" type="fixed">
+    <parent link="zed_mount_link"/>
+    <child link="zed_camera_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Camera center -->
+  <link name="zed_camera_center"/>
+
+  <joint name="zed_camera_center_joint" type="fixed">
+    <parent link="zed_camera_link"/>
+    <child link="zed_camera_center"/>
+nano /home/aaryan/gz_ws/src/iris_with_zed2i_description/urdf/iris_with_zed2i.urdf.xacro    <origin xyz="0.10 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Left camera -->
+  <link name="zed_left_camera_frame"/>
+
+  <joint name="zed_left_camera_joint" type="fixed">
+    <parent link="zed_camera_center"/>
+    <child link="zed_left_camera_frame"/>
+    <origin xyz="0 0.10 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Left optical -->
+  <link name="zed_left_camera_frame_optical"/>
+
+  <joint name="zed_left_camera_optical_joint" type="fixed">
+    <parent link="zed_left_camera_frame"/>
+    <child link="zed_left_camera_frame_optical"/>
+    <origin xyz="0 0 0"
+            rpy="-1.57079632679 0 -1.57079632679"/>
+  </joint>
+
+  <!-- Right camera -->
+  <link name="zed_right_camera_frame"/>
+
+  <joint name="zed_right_camera_joint" type="fixed">
+    <parent link="zed_camera_center"/>
+    <child link="zed_right_camera_frame"/>
+    <origin xyz="0 -0.10 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Right optical -->
+  <link name="zed_right_camera_frame_optical"/>
+
+  <joint name="zed_right_camera_optical_joint" type="fixed">
+    <parent link="zed_right_camera_frame"/>
+    <child link="zed_right_camera_frame_optical"/>
+    <origin xyz="0 0 0"
+            rpy="-1.57079632679 0 -1.57079632679"/>
+  </joint>
+
+</robot>

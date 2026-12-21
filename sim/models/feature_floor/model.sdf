@@ -1,0 +1,3817 @@
+<?xml version="1.0"?>
+<sdf version="1.8">
+  <model name="feature_floor">
+    <static>true</static>
+
+    <link name="patch_1">
+      <pose>-8.157 -7.194 0.012 0 0 2.46413</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.526 0.498 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_2">
+      <pose>-8.284 -5.187 0.012 0 0 1.35729</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.463 0.444 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_3">
+      <pose>-8.036 -4.155 0.012 0 0 -2.13842</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.589 0.537 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_4">
+      <pose>-8.241 -2.680 0.012 0 0 -2.53390</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.338 0.224 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_5">
+      <pose>-7.669 0.915 0.012 0 0 0.74468</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.439 0.570 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_6">
+      <pose>-7.857 1.682 0.012 0 0 -2.64024</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.287 0.316 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_7">
+      <pose>-8.033 4.234 0.012 0 0 1.06924</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.256 0.347 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_8">
+      <pose>-7.840 5.764 0.012 0 0 0.87964</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.358 0.645 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_9">
+      <pose>-8.123 7.188 0.012 0 0 1.91666</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.206 0.566 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_10">
+      <pose>-8.202 8.310 0.012 0 0 0.97665</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.592 0.328 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_11">
+      <pose>-8.252 11.171 0.012 0 0 -0.44966</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.433 0.531 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_12">
+      <pose>-7.652 11.747 0.012 0 0 2.26887</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.412 0.535 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_13">
+      <pose>-7.306 -6.083 0.012 0 0 2.95987</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.648 0.429 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_14">
+      <pose>-6.731 -3.824 0.012 0 0 -1.29748</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.541 0.340 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_15">
+      <pose>-6.682 -2.737 0.012 0 0 -2.01909</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.304 0.415 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_16">
+      <pose>-6.903 -0.924 0.012 0 0 0.24743</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.252 0.538 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_17">
+      <pose>-7.272 1.904 0.012 0 0 -1.63707</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.643 0.559 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_18">
+      <pose>-7.010 4.698 0.012 0 0 -2.33488</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.537 0.540 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_19">
+      <pose>-6.981 7.075 0.012 0 0 1.60388</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.633 0.617 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_20">
+      <pose>-6.880 8.911 0.012 0 0 -1.58395</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.603 0.392 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_21">
+      <pose>-6.938 9.811 0.012 0 0 0.82374</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.284 0.213 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_22">
+      <pose>-7.328 10.881 0.012 0 0 -0.09164</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.422 0.311 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_23">
+      <pose>-6.695 12.050 0.012 0 0 1.93206</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.402 0.549 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_24">
+      <pose>-5.889 -8.102 0.012 0 0 -2.80122</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.373 0.586 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_25">
+      <pose>-5.840 -6.790 0.012 0 0 0.22799</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.231 0.270 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_26">
+      <pose>-6.155 -6.175 0.012 0 0 2.27042</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.614 0.388 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_27">
+      <pose>-5.893 -4.972 0.012 0 0 1.59320</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.187 0.224 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_28">
+      <pose>-6.010 -4.200 0.012 0 0 -0.76043</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.368 0.208 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_29">
+      <pose>-5.801 -3.031 0.012 0 0 3.11283</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.379 0.630 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_30">
+      <pose>-6.217 -1.198 0.012 0 0 -2.75858</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.207 0.526 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_31">
+      <pose>-5.941 0.002 0.012 0 0 2.89516</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.581 0.254 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_32">
+      <pose>-6.302 2.253 0.012 0 0 0.43778</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.370 0.623 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_33">
+      <pose>-5.941 4.016 0.012 0 0 1.35837</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.619 0.276 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_34">
+      <pose>-6.258 5.102 0.012 0 0 2.73780</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.395 0.617 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_35">
+      <pose>-5.651 6.347 0.012 0 0 -1.47529</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.214 0.280 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_36">
+      <pose>-6.240 9.234 0.012 0 0 3.06137</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.511 0.467 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_37">
+      <pose>-5.778 9.860 0.012 0 0 -2.29781</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.492 0.621 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_38">
+      <pose>-5.153 -8.203 0.012 0 0 2.21741</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.341 0.503 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_39">
+      <pose>-4.716 -6.758 0.012 0 0 -1.40316</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.223 0.379 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_40">
+      <pose>-5.258 -5.664 0.012 0 0 1.29225</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.256 0.388 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_41">
+      <pose>-5.297 -4.732 0.012 0 0 2.10232</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.605 0.436 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_42">
+      <pose>-5.261 -4.134 0.012 0 0 2.26636</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.603 0.554 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_43">
+      <pose>-5.175 -3.278 0.012 0 0 -0.58825</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.547 0.596 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_44">
+      <pose>-5.236 -0.790 0.012 0 0 -2.01463</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.263 0.374 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_45">
+      <pose>-4.881 1.165 0.012 0 0 1.26467</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.297 0.255 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_46">
+      <pose>-4.778 3.972 0.012 0 0 -1.71157</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.323 0.554 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_47">
+      <pose>-5.155 5.699 0.012 0 0 0.05910</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.543 0.345 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_48">
+      <pose>-5.331 7.264 0.012 0 0 3.03824</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.303 0.453 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_49">
+      <pose>-5.046 8.160 0.012 0 0 0.07177</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.327 0.465 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_50">
+      <pose>-5.319 9.955 0.012 0 0 1.17406</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.424 0.559 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_51">
+      <pose>-5.301 11.115 0.012 0 0 2.18664</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.335 0.328 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_52">
+      <pose>-4.883 11.878 0.012 0 0 -1.93622</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.508 0.441 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_53">
+      <pose>-3.966 -5.350 0.012 0 0 0.50256</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.315 0.382 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_54">
+      <pose>-4.040 -4.200 0.012 0 0 1.85998</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.402 0.604 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_55">
+      <pose>-3.885 -1.917 0.012 0 0 -1.66587</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.224 0.627 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_56">
+      <pose>-4.211 -1.333 0.012 0 0 2.19746</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.295 0.403 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_57">
+      <pose>-3.730 0.053 0.012 0 0 -0.63050</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.518 0.360 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_58">
+      <pose>-3.824 2.189 0.012 0 0 -2.03646</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.230 0.380 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_59">
+      <pose>-3.960 3.292 0.012 0 0 -0.22215</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.237 0.243 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_60">
+      <pose>-3.769 10.034 0.012 0 0 -0.15913</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.602 0.530 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_61">
+      <pose>-2.806 -8.011 0.012 0 0 1.34174</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.292 0.387 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_62">
+      <pose>-3.126 -6.972 0.012 0 0 1.21862</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.245 0.289 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_63">
+      <pose>-3.065 -5.970 0.012 0 0 -0.50175</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.375 0.277 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_64">
+      <pose>-3.346 -3.104 0.012 0 0 2.84898</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.534 0.581 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_65">
+      <pose>-2.836 -1.790 0.012 0 0 -1.42669</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.602 0.409 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_66">
+      <pose>-3.115 -0.875 0.012 0 0 -0.20489</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.370 0.258 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_67">
+      <pose>-2.715 1.064 0.012 0 0 -0.44854</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.492 0.219 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_68">
+      <pose>-3.168 1.879 0.012 0 0 2.38535</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.394 0.339 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_69">
+      <pose>-3.293 4.664 0.012 0 0 -0.94273</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.434 0.650 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_70">
+      <pose>-3.336 9.757 0.012 0 0 0.40193</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.239 0.495 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_71">
+      <pose>-3.171 10.908 0.012 0 0 1.37198</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.465 0.633 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_72">
+      <pose>-2.332 -8.132 0.012 0 0 -0.64934</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.498 0.630 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_73">
+      <pose>-1.867 -6.911 0.012 0 0 2.20096</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.228 0.543 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_74">
+      <pose>-2.321 -4.977 0.012 0 0 0.92704</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.491 0.212 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_75">
+      <pose>-1.677 -1.905 0.012 0 0 -0.40535</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.569 0.512 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_76">
+      <pose>-1.784 0.027 0.012 0 0 1.45158</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.407 0.385 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_77">
+      <pose>-2.178 1.304 0.012 0 0 1.57379</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.311 0.392 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_78">
+      <pose>-2.004 1.878 0.012 0 0 -1.51832</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.409 0.347 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_79">
+      <pose>-2.343 5.314 0.012 0 0 -0.07177</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.220 0.518 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_80">
+      <pose>-1.795 7.715 0.012 0 0 -1.21764</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.284 0.505 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_81">
+      <pose>-1.978 8.948 0.012 0 0 1.27457</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.531 0.335 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_82">
+      <pose>-2.189 10.155 0.012 0 0 2.83294</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.328 0.529 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_83">
+      <pose>-1.833 10.844 0.012 0 0 0.60815</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.457 0.537 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_84">
+      <pose>-1.097 -8.138 0.012 0 0 -2.85561</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.513 0.239 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_85">
+      <pose>-0.862 -7.262 0.012 0 0 2.34187</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.588 0.411 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_86">
+      <pose>-1.042 -6.221 0.012 0 0 -0.13993</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.204 0.622 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_87">
+      <pose>-1.298 -4.909 0.012 0 0 0.39483</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.205 0.250 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_88">
+      <pose>-1.176 -3.959 0.012 0 0 0.74404</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.376 0.460 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_89">
+      <pose>-0.714 -3.142 0.012 0 0 0.43121</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.457 0.382 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_90">
+      <pose>-1.202 1.112 0.012 0 0 -2.66994</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.254 0.262 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_91">
+      <pose>-0.867 1.979 0.012 0 0 -1.36522</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.195 0.315 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_92">
+      <pose>-1.187 2.835 0.012 0 0 1.90949</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.552 0.457 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_93">
+      <pose>-0.969 4.103 0.012 0 0 -2.69291</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.607 0.569 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_94">
+      <pose>-1.022 8.863 0.012 0 0 0.25121</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.369 0.308 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_95">
+      <pose>-1.322 9.952 0.012 0 0 -2.56777</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.331 0.298 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_96">
+      <pose>-0.322 -7.821 0.012 0 0 2.61426</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.401 0.486 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_97">
+      <pose>0.220 -5.672 0.012 0 0 -1.12432</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.401 0.372 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_98">
+      <pose>0.136 -4.148 0.012 0 0 0.31477</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.624 0.562 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_99">
+      <pose>-0.173 -3.269 0.012 0 0 2.04158</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.543 0.587 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_100">
+      <pose>-0.061 -1.219 0.012 0 0 0.78797</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.350 0.536 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_101">
+      <pose>0.034 0.299 0.012 0 0 -2.37865</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.386 0.508 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_102">
+      <pose>-0.340 1.936 0.012 0 0 -2.42869</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.286 0.575 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_103">
+      <pose>0.303 3.854 0.012 0 0 -0.10996</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.512 0.375 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_104">
+      <pose>0.036 4.919 0.012 0 0 2.38338</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.613 0.419 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_105">
+      <pose>0.203 5.940 0.012 0 0 2.01407</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.619 0.419 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_106">
+      <pose>0.112 9.256 0.012 0 0 -1.05281</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.390 0.408 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_107">
+      <pose>0.303 10.259 0.012 0 0 -0.73532</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.641 0.292 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_108">
+      <pose>0.171 11.144 0.012 0 0 1.02849</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.561 0.361 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_109">
+      <pose>-0.324 12.002 0.012 0 0 2.35111</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.457 0.589 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_110">
+      <pose>1.287 -8.339 0.012 0 0 2.95282</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.248 0.589 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_111">
+      <pose>1.328 -7.113 0.012 0 0 2.21020</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.506 0.485 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_112">
+      <pose>0.872 -5.847 0.012 0 0 -2.91603</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.537 0.590 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_113">
+      <pose>1.129 -5.149 0.012 0 0 3.00548</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.287 0.222 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_114">
+      <pose>1.136 -3.718 0.012 0 0 -1.29831</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.202 0.554 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_115">
+      <pose>0.821 -3.062 0.012 0 0 -2.04160</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.500 0.265 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_116">
+      <pose>1.289 -1.250 0.012 0 0 -1.53733</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.397 0.299 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_117">
+      <pose>0.851 1.033 0.012 0 0 3.06400</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.215 0.624 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_118">
+      <pose>0.825 3.242 0.012 0 0 -0.10551</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.274 0.361 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_119">
+      <pose>0.901 3.857 0.012 0 0 2.07369</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.509 0.190 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_120">
+      <pose>1.046 5.130 0.012 0 0 0.66857</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.530 0.203 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_121">
+      <pose>1.211 8.803 0.012 0 0 1.60584</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.269 0.298 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_122">
+      <pose>1.959 -7.944 0.012 0 0 -1.28736</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.524 0.222 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_123">
+      <pose>1.743 -6.972 0.012 0 0 2.59801</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.637 0.430 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_124">
+      <pose>2.227 -6.013 0.012 0 0 -1.01338</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.559 0.531 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_125">
+      <pose>1.703 -4.822 0.012 0 0 1.09583</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.286 0.498 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_126">
+      <pose>2.203 -2.340 0.012 0 0 1.08591</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.432 0.394 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_127">
+      <pose>1.814 1.668 0.012 0 0 2.60913</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.596 0.444 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_128">
+      <pose>2.141 5.104 0.012 0 0 -2.90778</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.235 0.201 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_129">
+      <pose>1.814 6.026 0.012 0 0 2.82354</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.363 0.354 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_130">
+      <pose>2.170 6.758 0.012 0 0 -0.06693</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.375 0.227 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_131">
+      <pose>2.133 8.802 0.012 0 0 -0.86277</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.389 0.291 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_132">
+      <pose>2.334 9.901 0.012 0 0 -2.37404</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.367 0.269 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_133">
+      <pose>1.798 11.098 0.012 0 0 -1.04609</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.636 0.204 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_134">
+      <pose>3.231 -7.962 0.012 0 0 -1.67762</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.456 0.562 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_135">
+      <pose>3.339 -4.659 0.012 0 0 -2.45090</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.434 0.555 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_136">
+      <pose>2.901 -3.798 0.012 0 0 -1.47424</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.457 0.187 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_137">
+      <pose>3.172 -2.017 0.012 0 0 -2.45638</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.546 0.421 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_138">
+      <pose>3.081 -0.841 0.012 0 0 -1.24639</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.607 0.490 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_139">
+      <pose>2.985 -0.069 0.012 0 0 2.57422</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.502 0.410 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_140">
+      <pose>2.754 1.738 0.012 0 0 1.33299</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.473 0.455 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_141">
+      <pose>2.968 4.074 0.012 0 0 2.21666</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.227 0.510 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_142">
+      <pose>2.966 5.810 0.012 0 0 -0.52785</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.339 0.393 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_143">
+      <pose>2.869 6.828 0.012 0 0 -0.16168</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.628 0.503 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_144">
+      <pose>2.718 9.167 0.012 0 0 0.54328</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.562 0.441 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_145">
+      <pose>3.119 9.938 0.012 0 0 -0.48420</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.591 0.622 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_146">
+      <pose>4.055 -8.201 0.012 0 0 -2.46163</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.489 0.285 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_147">
+      <pose>4.184 -6.948 0.012 0 0 2.98166</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.559 0.577 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_148">
+      <pose>4.300 -5.769 0.012 0 0 1.27359</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.306 0.265 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_149">
+      <pose>3.777 -4.250 0.012 0 0 1.51405</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.489 0.213 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_150">
+      <pose>4.021 -3.087 0.012 0 0 -1.18352</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.393 0.254 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_151">
+      <pose>3.709 -1.313 0.012 0 0 1.09308</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.254 0.470 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_152">
+      <pose>3.947 0.075 0.012 0 0 0.07757</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.375 0.281 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_153">
+      <pose>3.848 1.125 0.012 0 0 -2.85622</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.409 0.494 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_154">
+      <pose>3.793 3.312 0.012 0 0 -1.32294</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.541 0.539 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_155">
+      <pose>4.173 3.773 0.012 0 0 0.00165</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.359 0.511 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_156">
+      <pose>4.253 4.680 0.012 0 0 2.27520</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.189 0.613 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_157">
+      <pose>4.147 5.942 0.012 0 0 -1.10101</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.234 0.190 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_158">
+      <pose>4.241 8.820 0.012 0 0 -0.65492</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.457 0.426 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_159">
+      <pose>4.195 10.703 0.012 0 0 -1.92326</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.478 0.429 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_160">
+      <pose>4.321 12.102 0.012 0 0 -1.53330</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.249 0.228 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_161">
+      <pose>5.191 -5.004 0.012 0 0 -0.32104</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.535 0.537 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_162">
+      <pose>4.698 -2.040 0.012 0 0 -2.78865</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.322 0.309 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_163">
+      <pose>4.973 -1.324 0.012 0 0 0.90897</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.353 0.315 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_164">
+      <pose>4.974 1.038 0.012 0 0 -0.31583</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.552 0.601 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_165">
+      <pose>4.983 1.756 0.012 0 0 2.50779</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.209 0.229 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_166">
+      <pose>5.102 3.677 0.012 0 0 0.15123</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.513 0.646 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_167">
+      <pose>5.293 4.921 0.012 0 0 -2.81257</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.544 0.499 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_168">
+      <pose>4.716 6.125 0.012 0 0 0.98372</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.314 0.520 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_169">
+      <pose>5.058 6.749 0.012 0 0 1.24709</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.344 0.635 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_170">
+      <pose>5.146 7.709 0.012 0 0 -1.07771</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.443 0.482 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_171">
+      <pose>6.102 -8.054 0.012 0 0 -2.00897</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.350 0.350 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_172">
+      <pose>6.186 -7.216 0.012 0 0 -1.28307</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.650 0.253 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_173">
+      <pose>6.028 -5.833 0.012 0 0 2.36494</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.427 0.491 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_174">
+      <pose>5.777 -3.865 0.012 0 0 1.38973</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.474 0.604 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_175">
+      <pose>6.123 -3.184 0.012 0 0 1.56160</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.389 0.314 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_176">
+      <pose>5.817 -1.674 0.012 0 0 -1.92255</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.549 0.605 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_177">
+      <pose>5.847 -1.083 0.012 0 0 1.99108</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.428 0.634 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_178">
+      <pose>5.986 0.910 0.012 0 0 0.09996</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.619 0.514 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_179">
+      <pose>6.184 1.841 0.012 0 0 -0.39287</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.605 0.249 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_180">
+      <pose>5.928 5.912 0.012 0 0 -1.73077</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.361 0.218 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_181">
+      <pose>5.851 11.231 0.012 0 0 1.29142</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.507 0.245 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_182">
+      <pose>6.801 -7.245 0.012 0 0 -0.48220</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.622 0.466 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_183">
+      <pose>6.735 -6.183 0.012 0 0 -2.74696</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.480 0.473 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_184">
+      <pose>7.011 -4.181 0.012 0 0 0.72137</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.247 0.382 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_185">
+      <pose>6.781 -2.882 0.012 0 0 2.84882</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.426 0.349 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_186">
+      <pose>7.342 -1.962 0.012 0 0 0.85244</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.364 0.401 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_187">
+      <pose>6.661 -0.798 0.012 0 0 0.80586</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.342 0.524 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_188">
+      <pose>6.897 -0.113 0.012 0 0 1.16039</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.482 0.570 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_189">
+      <pose>7.193 2.970 0.012 0 0 -1.88829</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.318 0.201 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_190">
+      <pose>6.867 3.929 0.012 0 0 -2.91150</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.563 0.402 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_191">
+      <pose>7.253 4.683 0.012 0 0 1.88082</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.488 0.308 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_192">
+      <pose>7.332 8.997 0.012 0 0 0.12111</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.414 0.614 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_193">
+      <pose>7.072 11.226 0.012 0 0 -2.63850</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.436 0.331 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_194">
+      <pose>7.072 11.948 0.012 0 0 -2.87546</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.504 0.345 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_195">
+      <pose>8.098 -6.796 0.012 0 0 -0.58930</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.207 0.495 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_196">
+      <pose>8.075 -2.803 0.012 0 0 1.74996</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.196 0.212 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_197">
+      <pose>8.315 -2.327 0.012 0 0 -0.81075</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.252 0.391 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_198">
+      <pose>8.021 -0.071 0.012 0 0 -2.42877</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.485 0.297 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_199">
+      <pose>7.921 1.043 0.012 0 0 -0.33758</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.303 0.302 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_200">
+      <pose>7.745 3.702 0.012 0 0 3.12439</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.261 0.515 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_201">
+      <pose>7.853 6.860 0.012 0 0 1.25801</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.254 0.513 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_202">
+      <pose>7.735 8.791 0.012 0 0 -2.97644</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.245 0.551 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_203">
+      <pose>7.977 10.338 0.012 0 0 -2.72848</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.241 0.596 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_204">
+      <pose>9.188 -7.774 0.012 0 0 0.89434</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.215 0.637 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_205">
+      <pose>9.012 -7.260 0.012 0 0 0.55158</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.570 0.439 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_206">
+      <pose>9.287 -6.311 0.012 0 0 -2.10702</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.238 0.252 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_207">
+      <pose>9.313 -3.987 0.012 0 0 -1.90819</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.314 0.217 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_208">
+      <pose>9.088 -2.920 0.012 0 0 0.57685</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.224 0.481 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_209">
+      <pose>9.087 -1.719 0.012 0 0 -2.88276</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.339 0.614 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_210">
+      <pose>9.314 -0.810 0.012 0 0 0.45325</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.304 0.279 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_211">
+      <pose>9.089 -0.147 0.012 0 0 1.91441</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.630 0.407 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_212">
+      <pose>8.701 0.692 0.012 0 0 -1.85968</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.387 0.408 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_213">
+      <pose>9.153 2.164 0.012 0 0 -2.31996</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.585 0.638 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_214">
+      <pose>8.724 2.819 0.012 0 0 -2.25643</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.238 0.391 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_215">
+      <pose>8.919 4.081 0.012 0 0 -2.13817</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.297 0.587 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_216">
+      <pose>8.762 7.347 0.012 0 0 -0.01652</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.399 0.593 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_217">
+      <pose>9.327 8.801 0.012 0 0 -0.03208</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.346 0.204 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_218">
+      <pose>8.656 9.725 0.012 0 0 -0.84334</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.243 0.304 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_219">
+      <pose>8.930 11.049 0.012 0 0 -2.67958</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.271 0.440 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_220">
+      <pose>9.035 12.228 0.012 0 0 -2.33317</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.473 0.467 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_221">
+      <pose>10.206 -8.113 0.012 0 0 -1.89087</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.621 0.535 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_222">
+      <pose>9.678 -7.323 0.012 0 0 0.12147</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.515 0.558 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_223">
+      <pose>9.880 -4.921 0.012 0 0 1.50369</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.256 0.646 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_224">
+      <pose>10.007 -3.007 0.012 0 0 -3.03706</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.445 0.403 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_225">
+      <pose>9.982 4.327 0.012 0 0 0.48779</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.548 0.545 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_226">
+      <pose>10.090 6.084 0.012 0 0 1.13554</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.575 0.249 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_227">
+      <pose>10.140 6.784 0.012 0 0 -0.54689</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.387 0.377 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_228">
+      <pose>10.192 8.294 0.012 0 0 -2.75027</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.590 0.526 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_229">
+      <pose>10.043 9.349 0.012 0 0 2.86944</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.405 0.357 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_230">
+      <pose>9.898 11.190 0.012 0 0 1.21462</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.519 0.482 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_231">
+      <pose>9.823 12.041 0.012 0 0 -1.27162</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.286 0.637 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_232">
+      <pose>10.986 -5.958 0.012 0 0 -1.33336</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.619 0.519 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_233">
+      <pose>11.336 -4.777 0.012 0 0 -1.31662</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.629 0.558 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_234">
+      <pose>11.297 -2.891 0.012 0 0 2.06058</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.531 0.281 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_235">
+      <pose>11.081 0.061 0.012 0 0 0.19504</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.294 0.495 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_236">
+      <pose>10.939 1.152 0.012 0 0 -3.10903</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.227 0.542 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_237">
+      <pose>11.107 3.266 0.012 0 0 1.60794</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.404 0.486 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.850 0.100 0.800 1</ambient>
+          <diffuse>0.850 0.100 0.800 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_238">
+      <pose>11.102 4.286 0.012 0 0 0.22087</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.222 0.450 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_239">
+      <pose>11.268 5.773 0.012 0 0 -0.64720</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.612 0.649 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_240">
+      <pose>11.174 7.261 0.012 0 0 -1.26674</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.316 0.198 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_241">
+      <pose>10.968 9.099 0.012 0 0 -2.29839</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.426 0.598 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_242">
+      <pose>10.785 9.729 0.012 0 0 -1.52515</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.256 0.396 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.200 0.950 1</ambient>
+          <diffuse>0.100 0.200 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_243">
+      <pose>10.886 10.857 0.012 0 0 0.69715</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.497 0.271 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_244">
+      <pose>11.711 -7.882 0.012 0 0 -1.10834</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.267 0.246 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_245">
+      <pose>11.919 -7.037 0.012 0 0 0.51812</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.305 0.335 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_246">
+      <pose>11.902 -6.185 0.012 0 0 -2.13806</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.494 0.399 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_247">
+      <pose>11.805 1.320 0.012 0 0 3.07146</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.405 0.394 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.050 0.850 0.850 1</ambient>
+          <diffuse>0.050 0.850 0.850 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_248">
+      <pose>12.034 1.980 0.012 0 0 -1.76927</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.433 0.492 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_249">
+      <pose>12.020 5.903 0.012 0 0 2.06575</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.611 0.233 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.950 0.950 1</ambient>
+          <diffuse>0.950 0.950 0.950 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_250">
+      <pose>12.026 6.765 0.012 0 0 1.13283</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.582 0.388 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.200 0.200 0.200 1</ambient>
+          <diffuse>0.200 0.200 0.200 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_251">
+      <pose>12.007 8.216 0.012 0 0 -0.27144</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.393 0.421 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.100 0.100 1</ambient>
+          <diffuse>0.950 0.100 0.100 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_252">
+      <pose>12.121 8.866 0.012 0 0 -3.12264</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.190 0.300 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.800 0.050 1</ambient>
+          <diffuse>0.950 0.800 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_253">
+      <pose>11.682 9.891 0.012 0 0 2.73056</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.210 0.647 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.100 0.850 0.150 1</ambient>
+          <diffuse>0.100 0.850 0.150 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="patch_254">
+      <pose>11.851 11.776 0.012 0 0 1.44067</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.244 0.482 0.008</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.950 0.450 0.050 1</ambient>
+          <diffuse>0.950 0.450 0.050 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+  </model>
+</sdf>
