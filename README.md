@@ -1,4 +1,4 @@
-# kiwi-gps-denied
+# Kiwi-Gps-Denied
 
 A drone that flies **without GPS**. A ZED 2i stereo camera gives the position (visual-inertial odometry, VIO),
 ArduPilot's EKF3 uses it instead of GPS, and companion code on a Jetson does the rest.
