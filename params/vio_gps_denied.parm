@@ -1,0 +1,13 @@
+# EKF3 with external navigation (vision / ZED VIO) and no GPS.
+# Same file for SITL and (later) the Cube.
+# Load in the MAVProxy console:   param load /full/path/to/vio_gps_denied.parm
+# Then RESTART SITL (close terminal 2 and start it again). Do not use "reboot": it stops SITL.
+AHRS_EKF_TYPE 3
+EK2_ENABLE 0
+EK3_ENABLE 1
+VISO_TYPE 1
+EK3_SRC1_POSXY 6
+EK3_SRC1_VELXY 6
+EK3_SRC1_POSZ 1
+EK3_SRC1_VELZ 6
+EK3_SRC1_YAW 6

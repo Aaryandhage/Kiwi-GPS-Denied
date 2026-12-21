@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.bag
+*.db3
+*.tlog
+mav.parm
+eeprom.bin
+repeat_logs/
+repeat_results.csv
+gz.log
+*.log
