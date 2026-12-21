@@ -64,7 +64,6 @@ bash scripts/run_repeat.sh 1.0 10                                               
 - The `iris_with_zed2i_description` ROS package (robot model and TF).
 - The obstacle map, planner and follower scripts (`local_*_v2.py`, `gps_denied_v2.py`, `goal_follower.py`).
 - The ZED vision bridge and the Jetson setup notes.
-- A licence.
 
 ## Known limits
 
