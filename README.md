@@ -14,7 +14,7 @@ real drone (Jetson Orin Nano Super + Cube Orange+ + ZED 2i).
 | GPS-free takeoff, hold, land: 1 m (10/10), 2 m (10/10), 5 m (5/5) | Done in simulation |
 | Safety stop tests (vision lost, drift limit, height limit) | Not recorded yet |
 | Hardware: Cube to Jetson, ZED position into the Cube, first flights | Not started |
-| Obstacle map, planner, missions from a ground station | Later (code exists in simulation, not in this repo yet) |
+| Obstacle map, planner, missions from a ground station | Later (code in `obstacle/`, simulation only, results not recorded yet) |
 
 Results: [docs/08-results.md](docs/08-results.md).
 
@@ -46,6 +46,8 @@ bash scripts/run_repeat.sh 1.0 10                                               
 | [08-results](docs/08-results.md) | All test runs |
 | [09-troubleshooting](docs/09-troubleshooting.md) | The problems we hit and the fixes |
 | [10-hardware-next](docs/10-hardware-next.md) | What changes on the real drone (plan) |
+| [11-sim-model-and-world](docs/11-sim-model-and-world.md) | The Gazebo model, world and ROS package, and how to install them |
+| [12-obstacle-avoidance](docs/12-obstacle-avoidance.md) | Obstacle map, planner and follower (simulation) |
 
 ## Files
 
@@ -56,13 +58,14 @@ bash scripts/run_repeat.sh 1.0 10                                               
 | `scripts/sim_vio_source.py` | Simulation only. Stands in for the ZED VIO. Optional noise. |
 | `scripts/zed_camera_info_fix.py` | Fixes the Gazebo left camera info for the point cloud (optional terminal). |
 | `scripts/dev_odometry.py` | Copies the simulator pose to `/odometry/filtered` for the planner (optional terminal). Not GPS-denied localisation. |
+| `sim/` | Gazebo drone model, world, extra models, ROS description package. |
+| `obstacle/` | Obstacle detector, voxel map, memory, planner, follower (simulation). |
 | `params/vio_gps_denied.parm` | EKF3 external-navigation settings. |
 
 ## Not in this repo yet (TODO)
 
-- The Gazebo model `iris_with_zed2i` and the world `iris_arducopter_obstacles.world`.
-- The `iris_with_zed2i_description` ROS package (robot model and TF).
-- The obstacle map, planner and follower scripts (`local_*_v2.py`, `gps_denied_v2.py`, `goal_follower.py`).
+- `zed_description` ROS package (location not found yet).
+- The RViz config (`local_planner.rviz`).
 - The ZED vision bridge and the Jetson setup notes.
 
 ## Known limits
