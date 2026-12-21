@@ -60,12 +60,7 @@ RTAB-Map is only used for `point_cloud_xyzrgb` (the optional camera and map term
 | Gazebo | Command | Packages |
 | --- | --- | --- |
 | Fortress (used here) | `ign gazebo` | `ignition-fortress` 1.0.3, `libignition-gazebo6` 6.17.1 |
-| Harmonic (not used here) | `gz sim` | `libgz-sim8` 8.16.0, `gz-sim8-cli` 8.16.0 |
 
-An old Harmonic build of the plugin lived in `~/ardupilot_gazebo`. Fortress picked it up through
-`GZ_SIM_SYSTEM_PLUGIN_PATH` and failed to load it, so SITL never connected
-(see `09-troubleshooting.md`, problem 1). The author renamed that folder to `~/ardupilot_gazebo_OLD`.
-**If you only install Fortress, you do not have this problem.**
 
 ## `~/.bashrc` lines that matter
 
