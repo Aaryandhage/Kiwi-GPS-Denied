@@ -92,6 +92,16 @@ script still running. The runner's own count (9 of 10) is correct.
 The 1 m takeoff test was run again after a fresh start of the whole simulation. The author reported it worked
 (numbers were not recorded).
 
+## Test evidence (video and screenshot)
+
+| File | What it shows | Date |
+| --- | --- | --- |
+| [Flight_test_1m.webm](https://drive.google.com/file/d/1EVaksCL8eHV9KTMGZmFSyB5YK_LLnuTl/view?usp=drive_link) (Google Drive, 16 MB) | Screen recording of a 1 m GPS-free takeoff test | 2026-12-22 |
+| `results/screenshots/` | Screenshot of the test (to be added) | 2026-12-22 |
+
+The video is a new run, not one of the 2026-12-17 batches above. The numbers for it were not recorded.
+The Drive link is unlisted: only people with the link can open it.
+
 ## Not done yet
 
 - The three safety stop tests (vision lost, drift limit, height limit): see `07-takeoff-test.md`.
