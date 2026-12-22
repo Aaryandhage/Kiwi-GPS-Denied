@@ -5,7 +5,9 @@ ArduPilot's EKF3 uses it instead of GPS, and companion code on a Jetson does the
 Everything is tested in simulation first (Gazebo + ArduPilot SITL + MAVROS + ROS 2 Humble), then moved to the
 real drone (Jetson Orin Nano Super + Cube Orange+ + ZED 2i).
 
-## Status (2026-12-21)
+## Status (2026-12-22)
+
+**Phase 1: GPS-free takeoff and hover in simulation** — core tests done, 3 safety stop tests open. Plan and status: [docs/13](docs/13-phase-1-test-plan.md).
 
 | Step | State |
 | --- | --- |
@@ -48,6 +50,7 @@ bash scripts/run_repeat.sh 1.0 10                                               
 | [10-hardware-next](docs/10-hardware-next.md) | What changes on the real drone (plan) |
 | [11-sim-model-and-world](docs/11-sim-model-and-world.md) | The Gazebo model, world and ROS package, and how to install them |
 | [12-obstacle-avoidance](docs/12-obstacle-avoidance.md) | Obstacle map, planner and follower (simulation) |
+| [13-phase-1-test-plan](docs/13-phase-1-test-plan.md) | Phase 1 goal, the 10-test plan and its status |
 
 ## Files
 

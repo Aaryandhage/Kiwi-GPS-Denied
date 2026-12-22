@@ -1,5 +1,7 @@
 # 08. Test results (simulation)
 
+Phase 1 (GPS-free takeoff and hover). The test plan is in [13-phase-1-test-plan.md](13-phase-1-test-plan.md).
+
 All runs: ArduCopter SITL with GPS disabled and EKF3 on ExternalNav, position from `sim_vio_source.py`,
 `vio_takeoff.py` with `hold` 20 s, PASS band target +/- 0.3 m, drift limit 0.5 m.
 Date: 2026-12-17. Machine and versions: `01-environment-and-versions.md`.
