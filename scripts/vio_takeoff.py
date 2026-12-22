@@ -9,6 +9,10 @@ source (ZED VIO on hardware, sim_vio_source.py in simulation) feeding
 Steps:  WAIT -> ORIGIN -> MODE -> ARM -> TAKEOFF -> HOLD -> LAND -> DONE
 Safety: any bad reading makes it switch to LAND. If the pilot changes the mode with the
         RC, the script stops commanding and does nothing more.
+        Ctrl+C, a closed terminal or lost SSH (SIGHUP), SIGTERM, or any error in the script
+        also switches to LAND (and retries until the mode really is LAND).
+        It cannot help if MAVROS or the Jetson itself dies: that needs the flight controller's
+        own failsafes (see docs/14-failsafe.md).
 
 Result: prints RESULT: PASS or FAIL and exits 0 or 1. Optional log_csv appends one line.
 Dry run (default) checks the readings and prints the plan. It sends NOTHING to the drone.
@@ -19,12 +23,15 @@ Hardware, first flight 1 m (raise step by step: 1, 2, 3, 5):
   python3 vio_takeoff.py --ros-args -p target:=1.0 -p dry_run:=false
 """
 import math
+import signal
 import sys
 import time
+import traceback
 
 try:
     import rclpy
     from rclpy.node import Node
+    from rclpy.signals import SignalHandlerOptions
     from rclpy.qos import qos_profile_sensor_data
     from geometry_msgs.msg import PoseStamped
     from geographic_msgs.msg import GeoPointStamped
@@ -289,16 +296,63 @@ class VioTakeoff(Node):
         pass
 
 
+def emergency_land(node, reason):
+    """Switch to LAND no matter how the script is ending. Retries until the mode is LAND.
+
+    Only acts if this script is really flying: not a dry run, the drone is armed and still
+    in GUIDED. If the pilot already took another mode, it does not touch it.
+    """
+    node.done = True                     # stops the tick loop from sending anything else
+    if node.dry:
+        return
+    try:
+        if not (node.state.armed and node.state.mode in ('GUIDED', 'LAND')):
+            print(f'[vio_takeoff] {reason}: not armed in GUIDED, nothing to land', flush=True)
+            return
+        print(f'[vio_takeoff] {reason}: switching to LAND', flush=True)
+        for _ in range(8):
+            if node.state.mode == 'LAND':
+                print('[vio_takeoff] mode is LAND, the flight controller is landing', flush=True)
+                return
+            fut = node.cli_mode.call_async(SetMode.Request(custom_mode='LAND'))
+            rclpy.spin_until_future_complete(node, fut, timeout_sec=1.0)
+            for _ in range(5):           # let the new /mavros/state arrive
+                rclpy.spin_once(node, timeout_sec=0.1)
+        if node.state.mode == 'LAND':
+            print('[vio_takeoff] mode is LAND, the flight controller is landing', flush=True)
+            return
+    except Exception as e:               # never hide the real problem behind a second one
+        print(f'[vio_takeoff] LAND request failed: {e}', flush=True)
+    print('[vio_takeoff] COULD NOT CONFIRM LAND. TAKE OVER WITH THE RC NOW.', flush=True)
+
+
+def _stop_signal(signum, frame):
+    raise KeyboardInterrupt
+
+
 def main():
-    rclpy.init()
+    # Keep Python's own Ctrl+C handling. rclpy's default handler shuts ROS down first,
+    # and then the LAND request could not be sent.
+    rclpy.init(signal_handler_options=SignalHandlerOptions.NO)
+    signal.signal(signal.SIGTERM, _stop_signal)
+    signal.signal(signal.SIGHUP, _stop_signal)     # terminal closed or SSH dropped
     node = VioTakeoff()
+    code = None
     try:
         while rclpy.ok() and not node.done:
             rclpy.spin_once(node, timeout_sec=0.1)
     except KeyboardInterrupt:
-        pass
+        node.hold_ok = False
+        emergency_land(node, 'interrupted (Ctrl+C / terminal closed / SIGTERM)')
+        code = 1
+    except Exception:
+        traceback.print_exc()
+        node.hold_ok = False
+        emergency_land(node, 'error in the script')
+        code = 2
     finally:
-        code = 0 if (node.dry or node.hold_ok) else 1
+        if code is None:
+            code = 0 if (node.dry or node.hold_ok) else 1
         node.destroy_node()
         rclpy.shutdown()
     sys.exit(code)

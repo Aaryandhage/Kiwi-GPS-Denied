@@ -7,7 +7,7 @@ real drone (Jetson Orin Nano Super + Cube Orange+ + ZED 2i).
 
 ## Status (2026-12-22)
 
-**Phase 1: GPS-free takeoff and hover in simulation** — core tests done, 3 safety stop tests open. Plan and status: [docs/13](docs/13-phase-1-test-plan.md).
+**Phase 1: GPS-free takeoff and hover in simulation** — core tests done, 6 safety tests open. Plan and status: [docs/13](docs/13-phase-1-test-plan.md).
 
 | Step | State |
 | --- | --- |
@@ -50,7 +50,8 @@ bash scripts/run_repeat.sh 1.0 10                                               
 | [10-hardware-next](docs/10-hardware-next.md) | What changes on the real drone (plan) |
 | [11-sim-model-and-world](docs/11-sim-model-and-world.md) | The Gazebo model, world and ROS package, and how to install them |
 | [12-obstacle-avoidance](docs/12-obstacle-avoidance.md) | Obstacle map, planner and follower (simulation) |
-| [13-phase-1-test-plan](docs/13-phase-1-test-plan.md) | Phase 1 goal, the 10-test plan and its status |
+| [13-phase-1-test-plan](docs/13-phase-1-test-plan.md) | Phase 1 goal, the test plan and its status |
+| [14-failsafe](docs/14-failsafe.md) | What happens on Ctrl+C, lost SSH, errors; flight controller failsafes to check |
 
 ## Files
 

@@ -32,13 +32,16 @@ below 0.5 m, landed and disarmed. Each test starts with a dry run, then a real r
 | 8 | Safety stop: sideways drift limit | `max_drift:=0.01` | ABORT, then LAND | **Open** |
 | 9 | Safety stop: height limit | `max_over:=-0.2` | ABORT, then LAND | **Open** |
 | 10 | Safety stop: vision lost | Ctrl+C on `sim_vio_source.py` during hold | `ABORT: vision pose is stale`, then LAND | **Open** |
+| 11 | Script stopped: Ctrl+C during hold | Ctrl+C in the script terminal | LAND, drone lands and disarms | **Open** |
+| 12 | Script stopped: terminal closed / `kill` | close the window, or `kill <pid>` | LAND | **Open** |
+| 13 | Pilot takes over | `mode loiter` in MAVProxy during hold | Script stops, does not force LAND | **Open** |
 
 Commands for every test are in [07](07-takeoff-test.md). Numbers per run are in [08](08-results.md).
 
 ## Phase 1 status
 
 Core hover tests (1 to 7): **done in simulation**.
-Safety stop tests (8 to 10): **open**. Run them and record them before the first hardware flight.
+Safety stop tests (8 to 13): **open**. Fail-safe design: [14](14-failsafe.md). Run them and record them before the first hardware flight.
 
 ## Known limits
 

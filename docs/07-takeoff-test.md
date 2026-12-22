@@ -22,6 +22,7 @@ States, in order:
 - **Dry run is the default.** It checks the readings and prints the plan. It sends nothing to the drone.
 - It switches to LAND if the pose is stale for more than 0.5 s, if the drone is more than 0.7 m above the target, or if it drifts more than 1.5 m sideways (all adjustable).
 - It switches to LAND if MAVROS loses the flight controller.
+- **Ctrl+C, a closed terminal, lost SSH, `kill`, or any error in the script also switches to LAND** (retried until the mode is LAND). See [14-failsafe.md](14-failsafe.md).
 - If the pilot changes the mode with the RC, the script stops commanding and does nothing more.
 - Always keep the RC in hand on hardware.
 
@@ -95,7 +96,7 @@ bash scripts/run_repeat.sh 2.0 10
 bash scripts/run_repeat.sh 5.0 5
 ```
 
-Stop at any time: Ctrl+C in the script terminal, then `mode land` in the MAVProxy console.
+Stop at any time: Ctrl+C in the script terminal. The script switches to LAND by itself. Check the MAVProxy console shows LAND; if it does not, type `mode land` there.
 
 ## Safety stop tests (one run each, each should end with ABORT and a landing)
 
