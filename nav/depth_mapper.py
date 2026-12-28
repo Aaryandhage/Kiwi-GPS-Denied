@@ -6,7 +6,7 @@ No ROS here (numpy only). The node gives it each depth image plus the drone pose
 How it works:
   1. Take every 8th pixel of the depth image. Turn each into a 3D point in the camera frame
      (Gazebo camera: x forward, y left, z up; depth is the distance along x).
-  2. Move the point into the drone frame (the camera sits 0.31 m ahead of and 0.12 m above the centre),
+  2. Move the point into the drone frame (in Gazebo the camera sits at the drone centre, 0.10 m to the left),
      then into the local frame with the VIO pose (position + full attitude).
   3. Keep only points at flight height (a slice +/- band). The floor and the ceiling are not obstacles.
   4. Count the points in a 2D grid of 0.15 m cells. A cell is "occupied" once it has been seen in
@@ -33,7 +33,7 @@ def quat_to_matrix(x, y, z, w):
 
 
 class DepthMap:
-    def __init__(self, res=0.15, half=60.0, hits_needed=2, radius=12.0, cam_xyz=(0.31, 0.06, 0.12),
+    def __init__(self, res=0.15, half=60.0, hits_needed=2, radius=12.0, cam_xyz=(0.0, 0.10, 0.0),
                  fov=1.05, stride=8, min_range=0.6, max_range=8.0, band=0.3):
         self.res, self.half, self.hits_needed, self.radius = res, half, hits_needed, radius
         self.cam = np.asarray(cam_xyz, float)
