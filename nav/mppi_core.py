@@ -34,6 +34,8 @@ class Mppi:
         self.tree = None
         self.n_obs = 0
         self.stats = {}
+        self.keep_viz, self.viz_n = False, 30     # keep some sample paths for drawing (RViz); off by default
+        self.viz = None
 
     def set_obstacles(self, pts):
         pts = np.asarray(pts, dtype=np.float64).reshape(-1, 2)
@@ -85,6 +87,27 @@ class Mppi:
         w /= w.sum()
         ess = 1.0 / float((w ** 2).sum())                                   # how many samples really count
         self.U = np.clip(self.U + (w[:, None, None] * eps).sum(0), -self.a_max, self.a_max)
+
+        if self.keep_viz:                                   # a few of the tried paths, the best one, and the chosen plan
+            idx = self.rng.choice(K, size=min(self.viz_n, K), replace=False)
+            plan, vp, pp = np.empty((T, 2)), v.copy(), p.copy()
+            for t in range(T):
+                vp = vp + self.U[t] * dt
+                sp = np.linalg.norm(vp)
+                if sp > self.v_max:
+                    vp = vp * (self.v_max / sp)
+                pp = pp + vp * dt
+                plan[t] = pp
+            g = goal - p
+            gn = np.array([-g[1], g[0]]) / max(float(np.linalg.norm(g)), 1e-9)      # left of the direction to the goal
+            side = (P[:, -1] - p) @ gn
+            alt = {}
+            for name, m in (('left', side > 0.3), ('right', side < -0.3)):          # best try that ends on each side
+                if m.any():
+                    k = int(np.flatnonzero(m)[np.argmin(S[m])])
+                    alt[name] = (P[k].copy(), float(S[k]))
+            self.viz = dict(paths=P[idx].copy(), cost=S[idx].copy(), best=P[int(np.argmin(S))].copy(),
+                            plan=plan, start=p.copy(), alt=alt)
 
         # command: the velocity the plan reaches a little ahead (the drone lags behind its commands)
         vc, pc = v.copy(), p.copy()

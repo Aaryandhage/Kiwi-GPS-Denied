@@ -40,6 +40,7 @@ from scipy.spatial import cKDTree                        # noqa: E402
 from mppi_core import Mppi                               # noqa: E402
 from depth_mapper import DepthMap, quat_to_matrix       # noqa: E402
 import world_obstacles                                   # noqa: E402
+import viz_markers                                       # noqa: E402
 
 try:
     import rclpy
@@ -48,6 +49,7 @@ try:
     from geometry_msgs.msg import PoseStamped, TwistStamped
     from sensor_msgs.msg import Image
     from mavros_msgs.srv import SetMode
+    from builtin_interfaces.msg import Time
     from vio_takeoff import VioTakeoff
 except ImportError:   # lets the helpers be tested without ROS
     VioTakeoff = object
@@ -98,6 +100,19 @@ class NavMission(VioTakeoff):
         d('mppi_sigma', 0.8)
         d('mppi_lam', 0.5)
         d('mppi_seed', -1)
+        d('mppi_amax', 1.0)         # max acceleration the planner may use (m/s^2)
+        d('mppi_rsafe', 1.1)        # start paying for being closer than this to an obstacle (m)
+        d('mppi_rcol', 0.40)        # counts as a hit inside this distance (m)
+        d('shape', False)           # speed shaping: slow down when the map shows an obstacle close ahead
+        d('shape_brake', 0.8)       # braking used to compute the safe speed (m/s^2)
+        d('shape_margin', 0.8)      # keep this much free distance when stopped (m)
+        d('stop_decel', 0.7)        # slow down so the drone can stop at the goal with this braking (m/s^2); 0 = off
+        d('speed_limit', 2.5)       # the simulation is never flown faster than this (m/s); raise it on purpose only
+        d('viz', False)             # publish RViz markers on /nav/viz (candidate paths, chosen path, maps)
+        d('viz_n', 30)              # how many of the tried paths to draw
+        d('tag', '')                # free text written in the results row (for example "A1")
+        d('detect_touch', 0.5)      # an obstacle counts as detected when a map cell is this close to a true obstacle point (m)
+        d('react_lat', 0.10)        # the drone has reacted when its sideways command is above this (m/s)
         d('depth_topic', '/zed/depth/image_raw')
         d('map_cam_x', 0.0)         # camera position in the drone frame (m): forward, left, up (checked in Gazebo 2026-12-24)
         d('map_cam_y', 0.10)
@@ -111,6 +126,10 @@ class NavMission(VioTakeoff):
         d('models_dir', '')
         g = lambda k: self.get_parameter(k).value
         self.speed, self.arrive_dist = float(g('speed')), float(g('arrive_dist'))
+        if self.speed > float(g('speed_limit')):
+            self.get_logger().warn(f'speed {self.speed} m/s is above speed_limit {float(g("speed_limit"))} m/s: '
+                                   f'using {float(g("speed_limit"))} m/s')
+            self.speed = float(g('speed_limit'))
         self.pass_dist, self.hold_after = float(g('pass_dist')), float(g('hold_after'))
         self.leash, self.goal_wait = float(g('leash')), float(g('goal_wait'))
         self.planner = str(g('planner'))
@@ -127,6 +146,18 @@ class NavMission(VioTakeoff):
         self.mppi, self.dmap, self.vel = None, None, None
         self.min_clear, self.cmp_ms = 99.0, []
         self.last_cmd = (0.0, 0.0)
+        self.map_pts = None
+        self.detect_dist, self.react_dist = None, None
+        self.speeds = []
+        self.v_lim = self.speed
+        self.shape = bool(g('shape'))
+        self.shape_brake, self.shape_margin = float(g('shape_brake')), float(g('shape_margin'))
+        self.tag = str(g('tag'))
+        self.stop_decel = float(g('stop_decel'))
+        self.viz_on, self.truth_pts, self.trail, self.last_viz_t = bool(g('viz')), None, [], 0.0
+        self.detect_touch, self.react_lat = float(g('detect_touch')), float(g('react_lat'))
+        self.p_amax, self.p_rsafe, self.p_rcol = float(g('mppi_amax')), float(g('mppi_rsafe')), float(g('mppi_rcol'))
+        self.p_range = float(g('map_range'))
         self.truth_tree = None
         self.traj, self.last_traj_t, self.t_arrive = [], -1.0, None
         self.log_traj = str(g('log_traj'))
@@ -135,7 +166,7 @@ class NavMission(VioTakeoff):
         self.warned_enc = False
         if self.planner == 'mppi':
             seed = int(g('mppi_seed'))
-            self.mppi = Mppi(v_max=self.speed, K=int(g('mppi_K')), T=int(g('mppi_T')),
+            self.mppi = Mppi(v_max=self.speed, a_max=self.p_amax, r_safe=self.p_rsafe, r_col=self.p_rcol, K=int(g('mppi_K')), T=int(g('mppi_T')),
                              sigma=float(g('mppi_sigma')), lam=float(g('mppi_lam')),
                              seed=None if seed < 0 else seed)
             self.dmap = DepthMap(cam_xyz=(float(g('map_cam_x')), float(g('map_cam_y')), float(g('map_cam_z'))),
@@ -149,11 +180,20 @@ class NavMission(VioTakeoff):
                 md = str(g('models_dir')) or os.path.join(os.path.dirname(os.path.abspath(ew)), '..', 'models')
                 pts, _ = world_obstacles.load_obstacles(ew, md, height=self.target)
                 self.truth_tree = cKDTree(pts) if len(pts) else None
+                self.truth_pts = pts
                 self.log(f'scoring only: {len(pts)} true obstacle points loaded (not used for planning)')
             self.log('MPPI with a live depth map (unknown world)')
         elif self.planner != 'straight':
             raise SystemExit(f'unknown planner "{self.planner}" (use straight or mppi)')
         self.pub_vel = self.create_publisher(TwistStamped, '/mavros/setpoint_velocity/cmd_vel', 10)
+        if self.viz_on:
+            if viz_markers.MarkerArray is None:
+                raise SystemExit('viz:=true needs ros-humble-visualization-msgs (sudo apt install ros-humble-visualization-msgs)')
+            from rclpy.qos import QoSProfile
+            self.pub_viz = self.create_publisher(viz_markers.MarkerArray, '/nav/viz', QoSProfile(depth=5))
+            if self.mppi is not None:
+                self.mppi.keep_viz, self.mppi.viz_n = True, int(g('viz_n'))
+            self.log('RViz markers on /nav/viz (fixed frame: map)')
         self.create_subscription(PoseStamped, '/nav/goal', self.on_goal, 10)
         self.log(f'goal {self.goal}, height {self.target} m, speed {self.speed} m/s, planner {self.planner}')
 
@@ -177,7 +217,23 @@ class NavMission(VioTakeoff):
         q = self.pose.pose.orientation
         pos = np.array(self.xyz())
         self.dmap.integrate(depth, pos, quat_to_matrix(q.x, q.y, q.z, q.w), self.z0 + self.target)
-        self.mppi.set_obstacles(self.dmap.points((pos[0], pos[1])))
+        self.map_pts = self.dmap.points((pos[0], pos[1]))
+        self.mppi.set_obstacles(self.map_pts)
+
+    def free_ahead(self, x, y):
+        """Distance to the nearest map cell in a 1.2 m wide strip toward the goal (m). 99 if none."""
+        if self.map_pts is None or len(self.map_pts) == 0 or self.goal is None:
+            return 99.0
+        gx, gy = self.goal[0] - x, self.goal[1] - y
+        n = math.hypot(gx, gy)
+        if n < 1e-6:
+            return 99.0
+        ux, uy = gx / n, gy / n
+        rel = self.map_pts - np.array([x, y])
+        fwd = rel[:, 0] * ux + rel[:, 1] * uy
+        lat = np.abs(-rel[:, 0] * uy + rel[:, 1] * ux)
+        m = (fwd > 0.0) & (lat < 0.6)
+        return float(fwd[m].min()) if m.any() else 99.0
 
     def on_goal(self, m):
         if self.phase in ('ARRIVED', 'LAND') or self.done:
@@ -232,8 +288,10 @@ class NavMission(VioTakeoff):
             self.goal_dist0 = math.hypot(self.goal[0] - self.start_xy[0], self.goal[1] - self.start_xy[1])
             self.t_goto = self.now()
             self.log(f'going to x {self.goal[0]:.2f}, y {self.goal[1]:.2f} ({self.goal_dist0:.1f} m from the start)')
+        d_pre = math.hypot(self.goal[0] - x, self.goal[1] - y)
+        v_cap = self.speed if self.stop_decel <= 0 else min(self.speed, math.sqrt(2.0 * self.stop_decel * d_pre))
         vx, vy, vz, dist = goal_velocity(x, y, z - self.z0, self.goal[0], self.goal[1],
-                                         self.target, self.speed)
+                                         self.target, v_cap)
         if dist <= self.arrive_dist:
             self.log(f'arrived, {dist:.2f} m from the goal')
             self.t_arrive = self.now()
@@ -251,19 +309,60 @@ class NavMission(VioTakeoff):
                     self.get_logger().warn(f'no depth image for {age:.1f} s, holding')
                 return
             cur_v = self.vel if self.vel is not None else self.last_cmd
-            vx, vy = self.mppi.step((x, y), cur_v, self.goal)
+            v_des = min(v_cap, 0.6 * dist)
+            if self.shape:                                  # safe speed so that it can still stop in the free distance
+                free = self.free_ahead(x, y)
+                v_safe = math.sqrt(2.0 * self.shape_brake * max(free - self.shape_margin, 0.0))
+                self.v_lim = max(0.15, min(self.speed, v_safe))
+                v_des = min(self.v_lim, v_cap, 0.6 * dist)
+                self.mppi.v_max = self.v_lim
+            vx, vy = self.mppi.step((x, y), cur_v, self.goal, v_des)
+            sp_cmd = math.hypot(vx, vy)
+            if sp_cmd > v_cap > 0:                          # hard limit so the stop at the goal is always possible
+                vx, vy = vx * v_cap / sp_cmd, vy * v_cap / sp_cmd
             self.last_cmd = (vx, vy)
             self.cmp_ms.append(self.mppi.stats['ms'])
             tree = self.truth_tree if self.truth_tree is not None else self.mppi.tree
+            d_true = float('nan')
             if tree is not None:
-                self.min_clear = min(self.min_clear, float(tree.query([x, y])[0]))
+                d_true = float(tree.query([x, y])[0])
+                self.min_clear = min(self.min_clear, d_true)
+            if cur_v is not None:
+                self.speeds.append(math.hypot(*cur_v))
+            if self.truth_tree is not None:
+                if self.detect_dist is None and self.map_pts is not None and len(self.map_pts):
+                    if float(self.truth_tree.query(self.map_pts)[0].min()) < self.detect_touch:
+                        self.detect_dist = d_true         # distance to the obstacle when the map first shows it
+                        self.log(f'obstacle detected at {d_true:.2f} m')
+                if self.react_dist is None and dist > 0.5:
+                    gx, gy = self.goal[0] - x, self.goal[1] - y
+                    lat = (-vx * gy + vy * gx) / max(math.hypot(gx, gy), 1e-6)
+                    if abs(lat) > self.react_lat and self.detect_dist is not None:
+                        self.react_dist = d_true         # distance when the drone first steers sideways
+                        self.log(f'first sideways move at {d_true:.2f} m from the obstacle')
             if time.monotonic() - self.last_warn > 5.0:
                 self.last_warn = time.monotonic()
                 self.log(f'{dist:.1f} m to go, map {self.mppi.n_obs} cells, MPPI {self.mppi.stats["ms"]:.0f} ms')
+        if self.viz_on and time.monotonic() - self.last_viz_t >= 0.2:
+            self.last_viz_t = time.monotonic()
+            self.trail.append((x, y))
+            try:
+                self.pub_viz.publish(viz_markers.build(
+                    Time(), self.z0 + self.target, self.start_xy, self.goal,
+                    self.mppi.viz if self.mppi is not None else None, self.trail,
+                    self.truth_pts, self.map_pts))
+            except Exception as e:                      # drawing must never stop the flight
+                self.viz_on = False
+                self.get_logger().warn(f'RViz markers switched off: {e}')
         if self.log_traj and self.now() - self.last_traj_t >= 0.2:
             self.last_traj_t = self.now()
+            sp = math.hypot(*self.vel) if self.vel is not None else float('nan')
+            dt_ = float('nan')
+            if self.truth_tree is not None:
+                dt_ = float(self.truth_tree.query([x, y])[0])
             self.traj.append((self.now() - self.t_flight, x, y, z - self.z0, vx, vy,
-                              self.mppi.n_obs if self.mppi is not None else 0))
+                              self.mppi.n_obs if self.mppi is not None else 0, sp, dt_, self.v_lim,
+                              int(self.detect_dist is not None), int(self.react_dist is not None)))
         v = TwistStamped()
         v.header.stamp = self.get_clock().now().to_msg()
         v.header.frame_id = 'map'
@@ -301,6 +400,31 @@ class NavMission(VioTakeoff):
             return getattr(self, 'ph_' + self.phase.lower())()
         return super().tick()
 
+    def save_traj(self):
+        """Write the flown path. Never overwrites an earlier file: a number is added to the name."""
+        if not (self.log_traj and self.traj):
+            return
+        path = self.log_traj
+        if os.path.exists(path):
+            base, ext = os.path.splitext(path)
+            n = 2
+            while os.path.exists(f'{base}_{n}{ext}'):
+                n += 1
+            path = f'{base}_{n}{ext}'
+        with open(path, 'w') as f:
+            f.write('t_s,x,y,z,cmd_vx,cmd_vy,map_cells,speed,dist_obstacle,speed_limit,detected,reacted\n')
+            for r in self.traj:
+                f.write(','.join(f'{v:.3f}' for v in r) + '\n')
+        self.traj = []
+        self.log(f'path saved to {path}')
+
+    def abort(self, why):
+        try:
+            self.save_traj()            # keep the path of a flight that was stopped by a safety rule
+        except Exception as e:
+            self.get_logger().warn(f'could not save the path: {e}')
+        super().abort(why)
+
     def finish(self):
         self.done = True
         if not self.dry:
@@ -317,16 +441,25 @@ class NavMission(VioTakeoff):
                      f'height {self.target} m  final error {err:.2f} m  path {self.path_len:.2f} m  '
                      f'time {secs:.0f} s  min clearance {clr:.2f} m ({src})  '
                      f'compute {ms_mean:.1f}/{ms_max:.1f} ms (mean/max)')
+            nan = float('nan')
+            det = nan if self.detect_dist is None else self.detect_dist
+            rea = nan if self.react_dist is None else self.react_dist
+            sp_mean = float(np.mean(self.speeds)) if self.speeds else nan
+            sp_max = float(np.max(self.speeds)) if self.speeds else nan
+            self.log(f'detected at {det:.2f} m, first sideways move at {rea:.2f} m, '
+                     f'speed mean/max {sp_mean:.2f}/{sp_max:.2f} m/s, time {secs:.1f} s')
             if self.log_csv:
+                head = ('time,tag,planner,speed,map_range,amax,rsafe,rcol,shape,goal_x,goal_y,height,result,final_err,'
+                        'path,secs,min_clear,clear_src,detect_dist,react_dist,mean_speed,max_speed,ms_mean,ms_max\n')
+                new = not os.path.exists(self.log_csv) or os.path.getsize(self.log_csv) == 0
                 with open(self.log_csv, 'a') as f:
-                    f.write(f'{time.strftime("%H:%M:%S")},{self.planner},{g[0]:.2f},{g[1]:.2f},{self.target},{res},'
-                            f'{err:.3f},{self.path_len:.2f},{secs:.0f},{clr:.3f},{src},{ms_mean:.2f},{ms_max:.2f}\n')
-        if self.log_traj and self.traj:
-            with open(self.log_traj, 'w') as f:
-                f.write('t_s,x,y,z,cmd_vx,cmd_vy,map_cells\n')
-                for r in self.traj:
-                    f.write(','.join(f'{v:.3f}' for v in r) + '\n')
-            self.log(f'path saved to {self.log_traj}')
+                    if new:
+                        f.write(head)
+                    f.write(f'{time.strftime("%H:%M:%S")},{self.tag},{self.planner},{self.speed},{self.p_range},'
+                            f'{self.p_amax},{self.p_rsafe},{self.p_rcol},{int(self.shape)},{g[0]:.2f},{g[1]:.2f},'
+                            f'{self.target},{res},{err:.3f},{self.path_len:.2f},{secs:.1f},{clr:.3f},{src},'
+                            f'{det:.2f},{rea:.2f},{sp_mean:.3f},{sp_max:.3f},{ms_mean:.2f},{ms_max:.2f}\n')
+        self.save_traj()
         self.log('finished')
 
 
@@ -342,6 +475,10 @@ def main():
     except KeyboardInterrupt:
         node.nav_ok = False
         emergency_land(node, 'interrupted (Ctrl+C / terminal closed / SIGTERM)')
+        try:
+            node.save_traj()
+        except Exception:
+            pass
         code = 1
     except Exception:
         traceback.print_exc()
