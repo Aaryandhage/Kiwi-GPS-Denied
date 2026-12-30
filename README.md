@@ -64,6 +64,7 @@ bash scripts/run_repeat.sh 1.0 10                                               
 | `scripts/dev_odometry.py` | Copies the simulator pose to `/odometry/filtered` for the planner (optional terminal). Not GPS-denied localisation. |
 | `sim/` | Gazebo drone model, world, extra models, ROS description package. |
 | `obstacle/` | Obstacle detector, voxel map, memory, planner, follower (simulation). |
+| `nav/` | Goal navigation: `nav_mission.py` (mission node), `mppi_core.py` (MPPI), `depth_mapper.py` (live 2D map), `world_obstacles.py` (scoring only), `viz_markers.py` (RViz), `plot_runs.py` (graphs). Results in `docs/16`. |
 | `params/vio_gps_denied.parm` | EKF3 external-navigation settings. |
 
 ## Not in this repo yet (TODO)
